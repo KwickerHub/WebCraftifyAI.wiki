@@ -39,10 +39,16 @@ Once you’ve selected a project assignment from the ideas page, please include 
 Please complete a matching mandatory qualification task on the idea page (also linked to with every idea/task on the idea page) when you apply. When applying with your own idea please check with the mentors/org admins beforehand to see which qualification task would be a good match. Applications without completed qualification task will not be considered.
 
 Ntem Kenyor(Project Manager and Fullstack Dev) # nkenyor@gmail.com
+Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com 
 Gideon Akpan(Frontend Designer) # gideonnakpan@gmail.com
 Kelly Effiong(UI/UX Designer) # klaudxmagazine@gmail.com
 Etorojah Okon(Frontend Designer) # etorojahokon100@gmail.com 
-Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com 
+Prince M. (Frontend Contributor, Node Creator) # princewillasotibe123@gmail.com
+Glory Praise(Frontend Designer - Functionality and Design) # emmaglorypraise@gmail.com
+Yaya O.(Backend, API Builder) # yahayaoyinkansola@gmail.com
+Akintola Richard (API MasterMind ) # akintolarichard@gmail.com 
+John Winifred(Js Contributor) # winifredjohnchidera123@gmail.com
+
 
 Goodluck.
 
