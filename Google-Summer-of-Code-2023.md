@@ -4,7 +4,7 @@
 Google Summer of code (also know as GSOC) is a annual program that helps to introduce more developers to open source development. Open source projects are projects that are open to the public. This implies that anyone can add lines of code to the project. Apart from lines of code, contributions can also help in the development of the documentation, marketing, design or translation. At the end of the day great team work is achieved and the open source project is greatly improved because of Google Summer of Code
 
 # KwickerHub
-![KwickerHub LOGO](https://kwickerhub.com/assets/img/brand_kwickerhub/kwickerhub.png)
+![Kwickerhub Logo](http://ec2-18-135-203-128.eu-west-2.compute.amazonaws.com/kwickerhub/frontend/assets/img/brand_kwickerhub/g83.png)
 **Kwickerhub** is a community of developers that intend to improve the approach to web development and design. Kwickerhub is a drag and drop website creation tool that implements the approach of visual programming in building web pages. Instead of creating templates alone like most drag and drop tools, we believe in the power of modules like (grids, sliders, designed tables, image carousels etc).
 
 We intend to make the creation of web applications less stressful, much faster and more efficient.
@@ -38,17 +38,18 @@ Once you’ve selected a project assignment from the ideas page, please include 
 
 Please complete a matching mandatory qualification task on the idea page (also linked to with every idea/task on the idea page) when you apply. When applying with your own idea please check with the mentors/org admins beforehand to see which qualification task would be a good match. Applications without completed qualification task will not be considered.
 
-Ntem Kenyor(Project Manager and Fullstack Dev) # nkenyor@gmail.com
-Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com 
-Gideon Akpan(Frontend Designer) # gideonnakpan@gmail.com
-Kelly Effiong(UI/UX Designer) # klaudxmagazine@gmail.com
-Etorojah Okon(Frontend Designer) # etorojahokon100@gmail.com 
-Prince M. (Frontend Contributor, Node Creator) # princewillasotibe123@gmail.com
-Glory Praise(Frontend Designer - Functionality and Design) # emmaglorypraise@gmail.com
-Yaya O.(Backend, API Builder) # yahayaoyinkansola@gmail.com
-Akintola Richard (API MasterMind ) # akintolarichard@gmail.com 
-John Winifred(Js Contributor) # winifredjohnchidera123@gmail.com
+* Ntem Kenyor(Project Manager and Fullstack Dev) # nkenyor@gmail.com
+* Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com 
+* Gideon Akpan(Frontend Designer) # gideonnakpan@gmail.com
+* Kelly Effiong(UI/UX Designer) # klaudxmagazine@gmail.com
+* Etorojah Okon(Frontend Designer) # etorojahokon100@gmail.com 
+* Prince M. (Frontend Contributor, Node Creator) # princewillasotibe123@gmail.com
+* Glory Praise(Frontend Designer - Functionality and Design) # emmaglorypraise@gmail.com
+* Yaya O.(Backend, API Builder) # yahayaoyinkansola@gmail.com
+* Akintola Richard (API MasterMind ) # akintolarichard@gmail.com 
+* John Winifred(Js Contributor) # winifredjohnchidera123@gmail.com
 
+Please, do well to check out our idea list: http://ec2-18-135-203-128.eu-west-2.compute.amazonaws.com/kwickerhub/GSoC/project_idea.html
 
 Goodluck.
 
