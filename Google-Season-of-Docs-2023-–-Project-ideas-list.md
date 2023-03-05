@@ -11,12 +11,12 @@ Kwickerhub is a visual programming software that uses the power of JavaScript to
 * A sense of Cascading style sheet(CSS)
 
 ## Mentors
-Ntem Kenyor(Project Manager and Fullstack Dev) # nkenyor@gmail.com # Github Profile: 
-Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com # Github Profile: https://github.com/Vcky4
-Glory Praise(Frontend Designer - Functionality and Design) # emmaglorypraise@gmail.com # Github Profile : https://github.com/emmaglorypraise
-John Winifred(Js Contributor) # winifredjohnchidera123@gmail.com # Github Profile: https://github.com/johnwinifred
-Yaya O.(Backend, API Builder) # yahayaoyinkansola@gmail.com # Github Profile: https://github.com/MaverickDe
-Akintola Richard (API MasterMind ) # akintolarichard@gmail.com # Github Profile: https://github.com/Kansoldev 
+1. Ntem Kenyor(Project Manager and Fullstack Dev) # nkenyor@gmail.com # Github Profile: 
+2. Victor Okon(Project Manager - Workflow, Open Source Directives) # okon.victor.u@gmail.com # Github Profile: https://github.com/Vcky4
+3. Glory Praise(Frontend Designer - Functionality and Design) # emmaglorypraise@gmail.com # Github Profile : https://github.com/emmaglorypraise
+4. John Winifred(Js Contributor) # winifredjohnchidera123@gmail.com # Github Profile: https://github.com/johnwinifred
+5. Yaya O.(Backend, API Builder) # yahayaoyinkansola@gmail.com # Github Profile: https://github.com/MaverickDe
+6. Akintola Richard (API MasterMind ) # akintolarichard@gmail.com # Github Profile: https://github.com/Kansoldev 
 
 ## List of Idea areas and Topics presented as relative questions and Topics
 * How to get started with Kwickerhub
