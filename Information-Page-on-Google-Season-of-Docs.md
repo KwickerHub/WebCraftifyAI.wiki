@@ -1,6 +1,6 @@
 # Information Page
 
-**About Kwickerhub**
+## **About Kwickerhub**
 Kwickerhub is a community-driven organization that focuses on providing a user-friendly visual programming platform for web designers and UI engineers. The platform enables users to create interactive and dynamic user interfaces without having to write a single line of code. It uses drag-and-drop functionality and intuitive graphical interfaces that enable designers to create complex layouts and interactions with ease.
 
 The Kwickerhub platform also has a robust library of pre-built components that designers can use to build their interfaces, further speeding up the development process. The platform is open-source, meaning that anyone can contribute to its development and improvement, making it an excellent option for collaborative web development projects.
