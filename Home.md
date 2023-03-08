@@ -2,10 +2,6 @@ Welcome to the frontend wiki!
 
 Most information about the project and relative blogs would be dropped here. Feel free to write and contribute.
 
-
-
-Yes, I can provide more details about Kwickerhub's mission and vision statements, as well as why we believe we have the potential to become one of the biggest open source projects in the next few years.
-
 Mission statement: Kwickerhub's mission is to empower web designers and UI engineers by providing them with a user-friendly visual programming platform that simplifies the development process and enables them to create complex and interactive user interfaces quickly and efficiently.
 
 Vision statement: Kwickerhub's vision is to become the leading open-source platform for visual programming, providing designers and UI engineers worldwide with a comprehensive set of tools and resources to build stunning user interfaces without needing extensive coding skills.
