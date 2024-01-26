@@ -38,7 +38,10 @@ For inquiries, please contact our team:
 - Abrar Faiz Mohammed (Fullstack) - abrarfaizmohammed@gmail.com
 - Yaya O. (Backend, API Builder) - yahayaoyinkansola@gmail.com
 - Akintola Richard (API MasterMind) - akintolarichard@gmail.com
+
+
 Support
+
 - John Winifred (Js Contributor) - winifredjohnchidera123@gmail.com
 - Kelly Effiong (UI/UX Designer) - klaudxmagazine@gmail.com
 - Gideon Akpan (Frontend Designer) - gideonnakpan@gmail.com
